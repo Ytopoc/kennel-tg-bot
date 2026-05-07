@@ -1,0 +1,19 @@
+# Telegram bot framework (provides the `telebot` module)
+pyTelegramBotAPI==4.29.1
+
+# HTTP / HTML parsing
+requests==2.32.5
+beautifulsoup4==4.14.2
+lxml==6.0.2
+
+# Browser automation for pedigree screenshots
+selenium==4.38.0
+
+# Image processing (cropping screenshots)
+pillow==12.0.0
+
+# Translations (uk/en)
+deep-translator==1.11.4
+
+# Loading secrets from .env
+python-dotenv==1.2.1

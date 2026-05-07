@@ -1,0 +1,45 @@
+# Секрети / Secrets
+.env
+.env.local
+*.env
+!.env.example
+
+# Віртуальне середовище / Virtual environment
+env/
+venv/
+.venv/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# База даних і фото користувачів / User data: DB and photos
+dogs.db
+*.sqlite
+*.sqlite3
+photo/dogs/*
+!photo/dogs/.gitkeep
+
+# Driver-бінарники (важкі, ставляться локально) / Driver binaries (heavy, install locally)
+Driver/msedgedriver.exe
+Driver/chromedriver.exe
+Driver/geckodriver.exe
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Логи / Logs
+*.log
